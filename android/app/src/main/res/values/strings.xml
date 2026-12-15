@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Amazing Gear</string>
+    <string name="title_activity_main">Amazing Gear</string>
+    <string name="package_name">com.birukyirsaw.amazinggear</string>
+    <string name="custom_url_scheme">com.birukyirsaw.amazinggear</string>
+</resources>
